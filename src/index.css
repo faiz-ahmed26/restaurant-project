@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+
+  --color-bg-primary: var(--bg-primary);
+  --color-bg-secondary: var(--bg-secondary);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-gold: var(--gold);
+  --color-gold-hover: var(--gold-hover);
+  --color-gold-glow: var(--gold-glow);
+  --color-border-custom: var(--border-custom);
+}
+
+:root {
+  --bg-primary: #faf8f5;
+  --bg-secondary: #f4f0e8;
+  --text-primary: #181715;
+  --text-secondary: #635f56;
+  --gold: #aa853f;
+  --gold-hover: #8f6d2f;
+  --gold-glow: rgba(170, 133, 63, 0.1);
+  --border-custom: rgba(24, 23, 21, 0.08);
+  color-scheme: light;
+}
+
+.dark {
+  --bg-primary: #0a0908;
+  --bg-secondary: #131210;
+  --text-primary: #f6f4ef;
+  --text-secondary: #a6a092;
+  --gold: #d4af37;
+  --gold-hover: #e5c158;
+  --gold-glow: rgba(212, 175, 55, 0.2);
+  --border-custom: rgba(246, 244, 239, 0.08);
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  transition: background-color 0.5s cubic-bezier(0.4, 0, 0.2, 1), color 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-custom);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold);
+}
+
+/* Premium gradient overlay animation background */
+.radial-glow-dark {
+  background: radial-gradient(circle at 50% 50%, rgba(212, 175, 55, 0.05) 0%, rgba(0,0,0,0) 80%);
+}
+
+.radial-glow-light {
+  background: radial-gradient(circle at 50% 50%, rgba(170, 133, 63, 0.03) 0%, rgba(0,0,0,0) 80%);
+}
+
+/* 3D-like perspective utility */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
