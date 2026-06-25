@@ -51,7 +51,7 @@ export const Hero: React.FC = () => {
               transition={{ duration: 0.8, delay: 0.2 }}
               className="text-text-secondary text-lg max-w-lg leading-relaxed"
             >
-              Indulge in a culinary odyssey. L'Étoile blends traditional French gastronomy with avant-garde molecular design, crafted daily by Michelin-starred culinary maestros.
+              Indulge in a culinary journey. The Star blends traditional dining with modern art, crafted daily by award-winning chefs.
             </motion.p>
           </div>
 

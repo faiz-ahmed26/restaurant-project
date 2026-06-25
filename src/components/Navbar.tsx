@@ -23,7 +23,7 @@ export const Navbar: React.FC = () => {
         <a href="#home" className="flex items-center gap-2 group">
           <UtensilsCrossed className="w-6 h-6 text-gold group-hover:rotate-45 transition-transform duration-500" />
           <span className="font-serif text-2xl font-bold tracking-widest text-text-primary">
-            L'ÉTOILE
+            THE STAR
           </span>
         </a>
 
